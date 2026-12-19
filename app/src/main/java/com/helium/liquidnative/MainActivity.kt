@@ -22,6 +22,7 @@ import com.helium.liquidnative.glass.GlassSettingsDialog
 import com.helium.liquidnative.glass.GlassStyle
 import com.helium.liquidnative.glass.LiquidGlass
 import com.helium.liquidnative.glass.UnlockAnimation
+import com.helium.liquidnative.glass.liquidGlass
 import kotlin.math.abs
 
 class MainActivity : AppCompatActivity() {
