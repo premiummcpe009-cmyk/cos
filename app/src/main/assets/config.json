@@ -1,0 +1,12 @@
+{
+  "gridCols": 4,
+  "gridRows": 6,
+  "dockCount": 4,
+  "iconShapePercent": 60,
+  "iconSizeDp": 58,
+  "showLabels": true,
+  "searchLabel": "Search",
+  "dotsIdleMs": 1500,
+  "preferredDockApps": ["phone", "message", "browser", "camera"],
+  "preferredHomePage1Apps": ["whatsapp", "instagram", "telegram", "spotify", "gallery", "file", "clock", "settings"]
+}
